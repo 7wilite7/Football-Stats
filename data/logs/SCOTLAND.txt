@@ -1,7 +1,32 @@
 ===== SCOTLAND
-WARN no table SCOTLAND
-WARN club not found SCOTLAND Rangers
-WARN club not found SCOTLAND Celtic
-WARN club not found SCOTLAND Heart of Midlothian
-fixtures 0 table 0 scope []
-KEEPING previous table/fixtures/availability for SCOTLAND
+WARN page has no readable data https://www.fotmob.com/leagues/64/overview/premiership | bytes 858498 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=64&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/leagues/64/fixtures/premiership | bytes 858552 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=64&ccode3=GBR
+fixtures 198 table 12 scope ['Rangers', 'Celtic', 'Heart of Midlothian']
+WARN page has no readable data https://www.fotmob.com/match/5793966 | bytes 1088482 | title None | next_data True | flight False
+WARN match page failed /matches/dundee-fc-vs-hibernian/2ua2iw#5793966
+WARN page has no readable data https://www.fotmob.com/match/5793969 | bytes 1149754 | title None | next_data True | flight False
+WARN match page failed /matches/aberdeen-vs-rangers/2edjdd#5793969
+WARN page has no readable data https://www.fotmob.com/match/5793982 | bytes 1047199 | title None | next_data True | flight False
+WARN match page failed /matches/dundee-fc-vs-aberdeen/2bpwfa#5793982
+WARN page has no readable data https://www.fotmob.com/match/5793983 | bytes 1205156 | title None | next_data True | flight False
+WARN match page failed /matches/st-johnstone-vs-dundee-united/2sun1t#5793983
+WARN page has no readable data https://www.fotmob.com/match/5793986 | bytes 1167247 | title None | next_data True | flight False
+WARN match page failed /matches/rangers-vs-falkirk/2fi71s#5793986
+WARN page has no readable data https://www.fotmob.com/match/5793987 | bytes 1132211 | title None | next_data True | flight False
+WARN match page failed /matches/kilmarnock-vs-st-mirren/2srhcr#5793987
+WARN page has no readable data https://www.fotmob.com/match/5793985 | bytes 1077256 | title None | next_data True | flight False
+WARN match page failed /matches/motherwell-vs-hibernian/3d7rki#5793985
+WARN page has no readable data https://www.fotmob.com/match/5793984 | bytes 1211099 | title None | next_data True | flight False
+WARN match page failed /matches/heart-midlothian-vs-celtic/38jg7m#5793984
+WARN page has no readable data https://www.fotmob.com/match/5793988 | bytes 656463 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5793990 | bytes 708965 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5793992 | bytes 661331 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/teams/9860/squad/heart-of-midlothian | bytes 1108985 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9860&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8548/squad/rangers | bytes 786404 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8548&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9925/squad/celtic | bytes 1118550 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9925&ccode3=GBR
+SCOTLAND {'new_matches': 0, 'cached': 81, 'run_seconds': 34, 'at': '2026-11-30T19:32Z'}
