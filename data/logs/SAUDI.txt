@@ -1,4 +1,39 @@
 ===== SAUDI
-WARN no table SAUDI
-fixtures 0 table 0 scope ['Al Qadsiah', 'Al Hilal', 'Al Nassr FC', 'Al Ittihad', 'Al Ahli']
-KEEPING previous table/fixtures/availability for SAUDI
+WARN page has no readable data https://www.fotmob.com/leagues/536/overview/saudi-pro-league | bytes 1032358 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=536&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/leagues/536/fixtures/saudi-pro-league | bytes 1032412 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=536&ccode3=GBR
+fixtures 306 table 18 scope ['Al Qadsiah', 'Al Hilal', 'Al Nassr FC', 'Al Ittihad', 'Al Ahli']
+WARN page has no readable data https://www.fotmob.com/match/1000021471 | bytes 1056072 | title None | next_data True | flight False
+WARN match page failed /matches/al-fateh-fc-vs-al-riyadh/3opfmif7#1000021471
+WARN page has no readable data https://www.fotmob.com/match/1000021469 | bytes 1071725 | title None | next_data True | flight False
+WARN match page failed /matches/al-shabab-vs-abha/emi1239#1000021469
+WARN page has no readable data https://www.fotmob.com/match/1000021475 | bytes 1044875 | title None | next_data True | flight False
+WARN match page failed /matches/al-faisaly-vs-al-diriyah/pcali137#1000021475
+WARN page has no readable data https://www.fotmob.com/match/1000021474 | bytes 1074042 | title None | next_data True | flight False
+WARN match page failed /matches/al-khaleej-vs-al-kholood/rg62gp0b#1000021474
+WARN page has no readable data https://www.fotmob.com/match/1000021476 | bytes 1056796 | title None | next_data True | flight False
+WARN match page failed /matches/al-qadsiah-vs-al-fayha/2zobepib#1000021476
+WARN page has no readable data https://www.fotmob.com/match/1000021473 | bytes 1028571 | title None | next_data True | flight False
+WARN match page failed /matches/al-ittihad-vs-neom-sc/im5fqef0#1000021473
+WARN page has no readable data https://www.fotmob.com/match/1000021472 | bytes 1024055 | title None | next_data True | flight False
+WARN match page failed /matches/al-hazem-vs-al-nassr-fc/9jjwng5#1000021472
+WARN page has no readable data https://www.fotmob.com/match/1000021470 | bytes 1133137 | title None | next_data True | flight False
+WARN match page failed /matches/al-hilal-vs-al-ettifaq/2i7d7fr#1000021470
+WARN page has no readable data https://www.fotmob.com/match/1000021468 | bytes 1135283 | title None | next_data True | flight False
+WARN match page failed /matches/al-ahli-vs-al-taawoun/9yhykz2#1000021468
+WARN page has no readable data https://www.fotmob.com/match/1000021479 | bytes 587481 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/1000021480 | bytes 607872 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/1000021477 | bytes 595567 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/1000021481 | bytes 600680 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/teams/2529/squad/al-hilal | bytes 1062602 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=2529&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8577/squad/al-ittihad | bytes 1057021 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8577&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/2530/squad/al-ahli | bytes 1045060 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=2530&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/101918/squad/al-nassr-fc | bytes 1031484 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=101918&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/101919/squad/al-qadsiah | bytes 1031177 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=101919&ccode3=GBR
+SAUDI {'new_matches': 0, 'cached': 105, 'run_seconds': 42, 'at': '2026-11-30T19:30Z'}
