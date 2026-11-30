@@ -1,35 +1,3 @@
 ===== TURKEY
-WARN page has no readable data https://www.fotmob.com/leagues/71/overview/super-lig | bytes 1047709 | title None | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=71&ccode3=GBR
-WARN page has no readable data https://www.fotmob.com/leagues/71/fixtures/super-lig | bytes 1047761 | title None | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=71&ccode3=GBR
 fixtures 306 table 18 scope ['Galatasaray', 'Fenerbahçe', 'Beşiktaş', 'Trabzonspor']
-WARN page has no readable data https://www.fotmob.com/match/5904814 | bytes 1100470 | title None | next_data True | flight False
-WARN match page failed /matches/alanyaspor-vs-konyaspor/1go0ds#5904814
-WARN page has no readable data https://www.fotmob.com/match/5904815 | bytes 1152727 | title None | next_data True | flight False
-WARN match page failed /matches/rizespor-vs-kasmpasa/dz6cz#5904815
-WARN page has no readable data https://www.fotmob.com/match/5904820 | bytes 1125527 | title None | next_data True | flight False
-WARN match page failed /matches/genclerbirligi-vs-samsunspor/2jp6f3#5904820
-WARN page has no readable data https://www.fotmob.com/match/5904812 | bytes 1099637 | title None | next_data True | flight False
-WARN match page failed /matches/gaziantep-fk-vs-amed-sportif/2bnj37s#5904812
-WARN page has no readable data https://www.fotmob.com/match/5904817 | bytes 1055154 | title None | next_data True | flight False
-WARN match page failed /matches/kocaelispor-vs-corum-fk/tksz9ok#5904817
-WARN page has no readable data https://www.fotmob.com/match/5904813 | bytes 1138927 | title None | next_data True | flight False
-WARN match page failed /matches/basaksehir-vs-eyupspor/d0z3a#5904813
-WARN page has no readable data https://www.fotmob.com/match/5904818 | bytes 1125580 | title None | next_data True | flight False
-WARN match page failed /matches/fenerbahce-vs-erzurumspor-fk/jc7jyfm#5904818
-WARN page has no readable data https://www.fotmob.com/match/5904816 | bytes 1058593 | title None | next_data True | flight False
-WARN match page failed /matches/goztepe-vs-trabzonspor/14ll3f#5904816
-WARN page has no readable data https://www.fotmob.com/match/5904827 | bytes 643246 | title None | next_data True | flight False
-WARN page has no readable data https://www.fotmob.com/match/5904823 | bytes 492017 | title None | next_data True | flight False
-WARN page has no readable data https://www.fotmob.com/match/5904828 | bytes 460684 | title None | next_data True | flight False
-WARN page has no readable data https://www.fotmob.com/match/5904821 | bytes 489284 | title None | next_data True | flight False
-WARN page has no readable data https://www.fotmob.com/teams/9752/squad/trabzonspor | bytes 1143086 | title icInjury | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9752&ccode3=GBR
-WARN page has no readable data https://www.fotmob.com/teams/10188/squad/besiktas | bytes 1160558 | title icInjury | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10188&ccode3=GBR
-WARN page has no readable data https://www.fotmob.com/teams/8637/squad/galatasaray | bytes 1152996 | title icInjury | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8637&ccode3=GBR
-WARN page has no readable data https://www.fotmob.com/teams/8695/squad/fenerbahce | bytes 1164000 | title icInjury | next_data True | flight False
-used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8695&ccode3=GBR
-TURKEY {'new_matches': 0, 'cached': 108, 'run_seconds': 30, 'at': '2026-11-30T19:32Z'}
+TURKEY {'new_matches': 9, 'cached': 117, 'run_seconds': 33, 'at': '2026-11-30T20:40Z'}
