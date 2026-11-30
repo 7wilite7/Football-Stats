@@ -33,9 +33,81 @@ def get(url, tries=3, delay=0.6, as_json=False):
     return None
 
 
-def page_props(html):
-    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html or "", re.S)
-    return json.loads(m.group(1))["props"]["pageProps"] if m else None
+PAGE_KEYS = ("general", "header", "content", "table", "fixtures", "fallback", "details", "overview", "matches")
+
+
+def _walk_dicts(x, depth=0):
+    if depth > 60: return
+    if isinstance(x, dict):
+        yield x
+        for v in x.values(): yield from _walk_dicts(v, depth + 1)
+    elif isinstance(x, list):
+        for v in x: yield from _walk_dicts(v, depth + 1)
+
+
+def _flight_objects(html):
+    """Next.js App Router pages carry their data in self.__next_f.push([1,"..."]) chunks, not __NEXT_DATA__."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,\s*("(?:[^"\\]|\\.)*")\]\)', html, re.S)
+    if not chunks: return []
+    text = ""
+    for c in chunks:
+        try: text += json.loads(c)
+        except Exception: pass
+    objs, dec = [], json.JSONDecoder()
+    for line in text.split("\n"):
+        m = re.match(r'^[0-9a-zA-Z]+:(.*)$', line)
+        body = m.group(1) if m else line
+        for i, ch in enumerate(body[:2]):
+            if ch in "[{":
+                try: objs.append(dec.raw_decode(body[i:])[0]); break
+                except Exception: pass
+    return objs
+
+
+def page_props(html, url=""):
+    """Page data as a dict. Tries the old __NEXT_DATA__ blob, then the newer App Router flight data."""
+    if not html:
+        return None
+    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
+    if m:
+        try:
+            pp = json.loads(m.group(1)).get("props", {}).get("pageProps")
+            if pp: return pp
+        except Exception as e:
+            log("WARN __NEXT_DATA__ unreadable", url, repr(e))
+    objs = _flight_objects(html)
+    if objs:
+        best = None
+        for d in _walk_dicts(objs):
+            hits = sum(1 for k in PAGE_KEYS if k in d)
+            if hits and (best is None or hits > best[0]): best = (hits, d)
+        if best: return best[1]
+    t = re.search(r"<title>(.*?)</title>", html, re.S)
+    log("WARN page has no readable data", url, "| bytes", len(html), "| title", (t.group(1).strip()[:80] if t else None),
+        "| next_data", "__NEXT_DATA__" in html, "| flight", "__next_f" in html)
+    return None
+
+
+def fm_page(path):
+    """FotMob page data, falling back to FotMob's own JSON API when the HTML has nothing readable."""
+    url = "https://www.fotmob.com" + path
+    pp = page_props(get(url), url)
+    if pp: return pp
+    api = None
+    m = re.match(r"^/leagues/(\d+)/", path)
+    if m: api = f"https://www.fotmob.com/api/data/leagues?id={m.group(1)}&ccode3=GBR"
+    m = re.match(r"^/matches?/(\d+)", path)
+    if m: api = f"https://www.fotmob.com/api/data/matchDetails?matchId={m.group(1)}"
+    m = re.match(r"^/teams/(\d+)/", path)
+    if m: api = f"https://www.fotmob.com/api/data/teams?id={m.group(1)}&ccode3=GBR"
+    if not api: return None
+    j = get(api, tries=2, as_json=True)
+    if isinstance(j, dict) and j:
+        log("used FotMob API fallback", api)
+        if m and path.startswith("/teams/"):
+            return {"fallback": {f"team-{m.group(1)}": j}}
+        return j
+    return None
 
 
 def norm(s):
@@ -74,9 +146,11 @@ def find_tables(o):
 
 
 def league_table(lg):
-    pp = page_props(get(f"https://www.fotmob.com/leagues/{lg['fm']}/overview/{lg['slug']}"))
+    pp = fm_page(f"/leagues/{lg['fm']}/overview/{lg['slug']}")
     rows = []
-    for t in find_tables(pp.get("table") if pp else None):
+    tables = find_tables(pp.get("table")) if pp else []
+    if pp and not tables: tables = find_tables(pp)
+    for t in tables:
         rows.extend(t)
     seen, res = set(), []
     for r in rows:
@@ -86,10 +160,13 @@ def league_table(lg):
 
 
 def league_fixtures(lg):
-    pp = page_props(get(f"https://www.fotmob.com/leagues/{lg['fm']}/fixtures/{lg['slug']}"))
-    fx = (pp or {}).get("fixtures") or {}
-    am = fx.get("allMatches") or []
-    return am
+    pp = fm_page(f"/leagues/{lg['fm']}/fixtures/{lg['slug']}") or {}
+    am = ((pp.get("fixtures") or {}).get("allMatches") or (pp.get("matches") or {}).get("allMatches"))
+    if not am:
+        for d in _walk_dicts(pp):
+            if isinstance(d.get("allMatches"), list) and d["allMatches"]:
+                am = d["allMatches"]; break
+    return am or []
 
 
 def scope_teams(lg, table):
@@ -256,7 +333,7 @@ SQUADS = {}   # team id -> player ids currently in the squad (to spot players wh
 
 
 def squad_injuries(team_id, team_name):
-    pp = page_props(get(f"https://www.fotmob.com/teams/{team_id}/squad/{team_slug(team_name)}"))
+    pp = fm_page(f"/teams/{team_id}/squad/{team_slug(team_name)}")
     out = {}
     if not pp: return out
     t = (pp.get("fallback") or {}).get(f"team-{team_id}") or {}
@@ -271,7 +348,7 @@ def squad_injuries(team_id, team_name):
 
 
 def next_match_unavailable(match_url):
-    pp = page_props(get("https://www.fotmob.com" + match_url))
+    pp = fm_page(match_url)
     out, raw = {}, []
     if not pp: return out, raw
     lu = (pp.get("content") or {}).get("lineup") or {}
@@ -312,7 +389,7 @@ def run_intl(lg, status):
                 continue
             p = os.path.join(mdir, f"{f['id']}.json")
             if os.path.exists(p): continue
-            pp = page_props(get(f"https://www.fotmob.com/match/{f['id']}"))
+            pp = fm_page(f"/match/{f['id']}")
             if not pp: log("WARN match page failed", f.get("pageUrl")); failed += 1; continue
             try:
                 m = extract_match(pp, lg["key"])
@@ -324,7 +401,12 @@ def run_intl(lg, status):
             m["espn"] = espn_supplement(m, part["espn"])
             jsave(p, m); new += 1
     if not seen_any:
+        # every competition came back empty: the source failed, so keep yesterday's tables/fixtures/availability
         PROBLEMS.append(f"{lg['key']}: no international competition returned any fixtures")
+        log("KEEPING previous table/fixtures/availability for", lg["key"])
+        status[lg["key"]] = {"new_matches": 0, "problem": True, "at": dt.datetime.utcnow().isoformat(timespec="minutes") + "Z"}
+        jsave(os.path.join(DATA, "status.json"), status)
+        return
     if failed >= 3 and failed >= 0.3 * (new + failed):
         PROBLEMS.append(f"{lg['key']}: {failed} of {new + failed} new match pages could not be read")
     # availability only for nations playing in the next 10 days (squad pages for 150+ nations would take too long)
@@ -379,7 +461,7 @@ def run(keys):
             if scope is not None and lg["mode"] == "table" and (h not in scope or a not in scope): continue
             p = os.path.join(mdir, f"{f['id']}.json")
             if os.path.exists(p): continue
-            pp = page_props(get(f"https://www.fotmob.com/match/{f['id']}"))
+            pp = fm_page(f"/match/{f['id']}")
             if not pp: log("WARN match page failed", f["pageUrl"]); failed += 1; continue
             try:
                 m = extract_match(pp, lg["key"])
