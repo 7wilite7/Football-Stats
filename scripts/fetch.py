@@ -68,11 +68,20 @@ def page_props(html, url=""):
     """Page data as a dict. Tries the old __NEXT_DATA__ blob, then the newer App Router flight data."""
     if not html:
         return None
-    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
+    # FotMob changed the tag's attributes on 24 Nov 2026, so match the id loosely, in any attribute order
+    m = re.search(r'<script\b[^>]*\bid=["\']?__NEXT_DATA__["\']?[^>]*>(.*?)</script>', html, re.S)
     if m:
         try:
-            pp = json.loads(m.group(1)).get("props", {}).get("pageProps")
-            if pp: return pp
+            nd = json.loads(m.group(1))
+            root = (nd.get("props") or {}).get("pageProps") or nd
+            if any(k in root for k in PAGE_KEYS): return root
+            # data may now sit one level down (e.g. pageProps.data): take the dict holding most expected keys
+            best = None
+            for d in _walk_dicts(root):
+                hits = sum(1 for k in PAGE_KEYS if k in d)
+                if hits and (best is None or hits > best[0]): best = (hits, d)
+            if best: return best[1]
+            log("WARN __NEXT_DATA__ found but no known keys", url, "| pageProps keys", list(root)[:15] if isinstance(root, dict) else type(root))
         except Exception as e:
             log("WARN __NEXT_DATA__ unreadable", url, repr(e))
     objs = _flight_objects(html)
