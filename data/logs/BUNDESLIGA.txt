@@ -1,4 +1,70 @@
 ===== BUNDESLIGA
-WARN no table BUNDESLIGA
-fixtures 0 table 0 scope None
-KEEPING previous table/fixtures/availability for BUNDESLIGA
+WARN page has no readable data https://www.fotmob.com/leagues/54/overview/bundesliga | bytes 1057206 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=54&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/leagues/54/fixtures/bundesliga | bytes 1057260 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=54&ccode3=GBR
+fixtures 306 table 18 scope None
+WARN page has no readable data https://www.fotmob.com/match/5881241 | bytes 1202290 | title None | next_data True | flight False
+WARN match page failed /matches/werder-bremen-vs-borussia-monchengladbach/2tq9jn#5881241
+WARN page has no readable data https://www.fotmob.com/match/5881234 | bytes 1176743 | title None | next_data True | flight False
+WARN match page failed /matches/elversberg-vs-1-fc-koln/2dkrlt#5881234
+WARN page has no readable data https://www.fotmob.com/match/5881236 | bytes 997781 | title None | next_data True | flight False
+WARN match page failed /matches/hamburger-sv-vs-bayern-munchen/36itoy#5881236
+WARN page has no readable data https://www.fotmob.com/match/5881238 | bytes 1104207 | title None | next_data True | flight False
+WARN match page failed /matches/union-berlin-vs-mainz-05/2p1hqe#5881238
+WARN page has no readable data https://www.fotmob.com/match/5881239 | bytes 1247682 | title None | next_data True | flight False
+WARN match page failed /matches/paderborn-vs-schalke-04/2vji41#5881239
+WARN page has no readable data https://www.fotmob.com/match/5881240 | bytes 1148762 | title None | next_data True | flight False
+WARN match page failed /matches/eintracht-frankfurt-vs-vfb-stuttgart/3c11ui#5881240
+WARN page has no readable data https://www.fotmob.com/match/5881235 | bytes 1137893 | title None | next_data True | flight False
+WARN match page failed /matches/freiburg-vs-rb-leipzig/80nandr#5881235
+WARN page has no readable data https://www.fotmob.com/match/5881237 | bytes 1221018 | title None | next_data True | flight False
+WARN match page failed /matches/hoffenheim-vs-augsburg/2acuwi#5881237
+WARN page has no readable data https://www.fotmob.com/match/5881233 | bytes 1182276 | title None | next_data True | flight False
+WARN match page failed /matches/bayer-leverkusen-vs-borussia-dortmund/2o3wkl#5881233
+WARN page has no readable data https://www.fotmob.com/match/5881244 | bytes 669992 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881242 | bytes 516857 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881243 | bytes 519259 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881247 | bytes 502269 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881248 | bytes 492473 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881250 | bytes 508638 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881245 | bytes 509104 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881249 | bytes 505992 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/5881246 | bytes 462294 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/teams/8226/squad/hoffenheim | bytes 1166250 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8226&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8358/squad/freiburg | bytes 1068045 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8358&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8232/squad/elversberg | bytes 753098 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8232&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/178475/squad/rb-leipzig | bytes 1153828 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=178475&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8460/squad/paderborn | bytes 770935 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8460&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10189/squad/schalke-04 | bytes 795452 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10189&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9905/squad/mainz-05 | bytes 786277 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9905&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8178/squad/bayer-leverkusen | bytes 1161337 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8178&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9810/squad/eintracht-frankfurt | bytes 786202 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9810&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10269/squad/vfb-stuttgart | bytes 1118597 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10269&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8722/squad/1-fc-koln | bytes 786290 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8722&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8406/squad/augsburg | bytes 792525 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8406&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8149/squad/union-berlin | bytes 789276 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8149&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8697/squad/werder-bremen | bytes 790146 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8697&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9788/squad/borussia-monchengladbach | bytes 821606 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9788&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9789/squad/borussia-dortmund | bytes 1137646 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9789&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9790/squad/hamburger-sv | bytes 791837 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9790&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9823/squad/bayern-munchen | bytes 1162622 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9823&ccode3=GBR
+BUNDESLIGA {'new_matches': 0, 'cached': 90, 'run_seconds': 89, 'at': '2026-11-30T19:17Z'}
