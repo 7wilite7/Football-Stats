@@ -1,4 +1,92 @@
 ===== MLS
-WARN no table MLS
-fixtures 0 table 0 scope None
-KEEPING previous table/fixtures/availability for MLS
+WARN page has no readable data https://www.fotmob.com/leagues/130/overview/mls | bytes 1708200 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=130&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/leagues/130/fixtures/mls | bytes 1708254 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=130&ccode3=GBR
+fixtures 538 table 30 scope None
+WARN page has no readable data https://www.fotmob.com/match/6580839 | bytes 1099617 | title None | next_data True | flight False
+WARN match page failed /matches/san-jose-earthquakes-vs-houston-dynamo-fc/1trfsc#6580839
+WARN page has no readable data https://www.fotmob.com/match/6580842 | bytes 1007147 | title None | next_data True | flight False
+WARN match page failed /matches/columbus-crew-vs-inter-miami-cf/5ynw6fqp#6580842
+WARN page has no readable data https://www.fotmob.com/match/6665016 | bytes 1045618 | title None | next_data True | flight False
+WARN match page failed /matches/real-salt-lake-vs-vancouver-whitecaps/moueiyr#6665016
+WARN page has no readable data https://www.fotmob.com/match/6580841 | bytes 1083982 | title None | next_data True | flight False
+WARN match page failed /matches/chicago-fire-fc-vs-charlotte-fc/bailzapa#6580841
+WARN page has no readable data https://www.fotmob.com/match/6580843 | bytes 1163674 | title None | next_data True | flight False
+WARN match page failed /matches/san-jose-earthquakes-vs-houston-dynamo-fc/1trfsc#6580843
+WARN page has no readable data https://www.fotmob.com/match/6580845 | bytes 1020717 | title None | next_data True | flight False
+WARN match page failed /matches/new-england-revolution-vs-philadelphia-union/915i9ls#6580845
+WARN page has no readable data https://www.fotmob.com/match/6665009 | bytes 1031941 | title None | next_data True | flight False
+WARN match page failed /matches/fc-cincinnati-vs-nashville-sc/h4cat8m3#6665009
+WARN page has no readable data https://www.fotmob.com/match/6580844 | bytes 1150166 | title None | next_data True | flight False
+WARN match page failed /matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580844
+WARN page has no readable data https://www.fotmob.com/match/6580846 | bytes 1236754 | title None | next_data True | flight False
+WARN match page failed /matches/fc-dallas-vs-portland-timbers/mnrhsos#6580846
+WARN page has no readable data https://www.fotmob.com/match/6833996 | bytes 627936 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6833997 | bytes 604876 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6833998 | bytes 620748 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6833961 | bytes 447377 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6834674 | bytes 366056 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6834675 | bytes 380554 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6834673 | bytes 397095 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/teams/56453/squad/toronto-fc | bytes 937640 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=56453&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/207242/squad/minnesota-united | bytes 964099 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=207242&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/267810/squad/orlando-city | bytes 979873 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=267810&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/1701119/squad/san-diego-fc | bytes 956360 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=1701119&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/1323940/squad/charlotte-fc | bytes 949261 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=1323940&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/161195/squad/cf-montreal | bytes 972740 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=161195&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6580/squad/new-england-revolution | bytes 959051 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6580&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/546238/squad/new-york-city-fc | bytes 997836 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=546238&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8259/squad/houston-dynamo-fc | bytes 961931 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8259&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/773958/squad/atlanta-united | bytes 957652 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=773958&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/1218886/squad/austin-fc | bytes 934120 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=1218886&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6602/squad/dc-united | bytes 960521 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6602&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6603/squad/san-jose-earthquakes | bytes 971624 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6603&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6604/squad/sporting-kansas-city | bytes 972554 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6604&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6606/squad/real-salt-lake | bytes 1002042 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6606&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/960720/squad/inter-miami-cf | bytes 972404 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=960720&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/867280/squad/los-angeles-fc | bytes 950846 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=867280&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/722265/squad/fc-cincinnati | bytes 961655 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=722265&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/130394/squad/seattle-sounders-fc | bytes 967523 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=130394&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/915807/squad/nashville-sc | bytes 956662 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=915807&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/191716/squad/philadelphia-union | bytes 970230 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=191716&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/307690/squad/portland-timbers | bytes 967567 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=307690&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/307691/squad/vancouver-whitecaps | bytes 973863 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=307691&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6637/squad/la-galaxy | bytes 962590 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6637&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6001/squad/columbus-crew | bytes 983105 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6001&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6514/squad/red-bull-new-york | bytes 990467 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6514&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8314/squad/colorado-rapids | bytes 969197 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8314&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/1427963/squad/st-louis-city | bytes 977781 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=1427963&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6397/squad/chicago-fire-fc | bytes 967427 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6397&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6399/squad/fc-dallas | bytes 977936 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6399&ccode3=GBR
+MLS {'new_matches': 0, 'cached': 519, 'run_seconds': 118, 'at': '2026-11-30T19:23Z'}
