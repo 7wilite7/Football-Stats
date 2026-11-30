@@ -1,4 +1,133 @@
 ===== UEL
-WARN no table UEL
-fixtures 0 table 0 scope []
-KEEPING previous table/fixtures/availability for UEL
+WARN page has no readable data https://www.fotmob.com/leagues/73/overview/europa-league | bytes 960192 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=73&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/leagues/73/fixtures/europa-league | bytes 960246 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/leagues?id=73&ccode3=GBR
+fixtures 144 table 36 scope ['AFC Bournemouth', 'Juventus', 'Ferencváros', 'Bayer Leverkusen', 'Benfica', 'Union St.Gilloise', 'Beşiktaş', 'NEC Nijmegen', 'Olympiacos', 'AZ Alkmaar', 'Anderlecht', 'Crystal Palace', 'Sunderland', 'Lyon', 'Hoffenheim', 'Levski Sofia', 'Dinamo Zagreb', 'Salzburg', 'Viktoria Plzeň', 'Milan', 'OFI Crete', 'Rennes', 'Torreense', 'Marseille', 'Celtic', 'Omonia Nicosia', 'Real Sociedad', 'NK Celje', 'Sparta Prague', 'Jagiellonia Białystok', 'Sturm Graz', 'Celta Vigo', 'Lillestrøm', 'Lech Poznań', 'Hapoel Beer Sheva', 'Ararat Armenia']
+WARN page has no readable data https://www.fotmob.com/match/6112357 | bytes 1171525 | title None | next_data True | flight False
+WARN match page failed /matches/hapoel-beer-sheva-vs-besiktas/3aeafz#6112357
+WARN page has no readable data https://www.fotmob.com/match/6112348 | bytes 1129570 | title None | next_data True | flight False
+WARN match page failed /matches/afc-bournemouth-vs-celta-vigo/2uv6vg#6112348
+WARN page has no readable data https://www.fotmob.com/match/6112290 | bytes 1087002 | title None | next_data True | flight False
+WARN match page failed /matches/bayer-leverkusen-vs-dinamo-zagreb/2s2nb7#6112290
+WARN page has no readable data https://www.fotmob.com/match/6112277 | bytes 1006557 | title None | next_data True | flight False
+WARN match page failed /matches/marseille-vs-levski-sofia/2gbnuk#6112277
+WARN page has no readable data https://www.fotmob.com/match/6112266 | bytes 1176443 | title None | next_data True | flight False
+WARN match page failed /matches/milan-vs-olympiacos/2g3jnd#6112266
+WARN page has no readable data https://www.fotmob.com/match/6112297 | bytes 1116081 | title None | next_data True | flight False
+WARN match page failed /matches/salzburg-vs-ararat-armenia/4wbac6kc#6112297
+WARN page has no readable data https://www.fotmob.com/match/6112288 | bytes 1110673 | title None | next_data True | flight False
+WARN match page failed /matches/lech-poznan-vs-union-stgilloise/uqirm#6112288
+WARN page has no readable data https://www.fotmob.com/match/6112282 | bytes 1119922 | title None | next_data True | flight False
+WARN match page failed /matches/viktoria-plzen-vs-benfica/22debz#6112282
+WARN page has no readable data https://www.fotmob.com/match/6112322 | bytes 1173657 | title None | next_data True | flight False
+WARN match page failed /matches/real-sociedad-vs-crystal-palace/2sn59p#6112322
+WARN page has no readable data https://www.fotmob.com/match/6112280 | bytes 975964 | title None | next_data True | flight False
+WARN match page failed /matches/nk-celje-vs-ferencvaros/1d48ho#6112280
+WARN page has no readable data https://www.fotmob.com/match/6112352 | bytes 1138812 | title None | next_data True | flight False
+WARN match page failed /matches/hoffenheim-vs-sturm-graz/2r1sxu#6112352
+WARN page has no readable data https://www.fotmob.com/match/6112252 | bytes 1169451 | title None | next_data True | flight False
+WARN match page failed /matches/omonia-nicosia-vs-juventus/2npadm#6112252
+WARN page has no readable data https://www.fotmob.com/match/6112261 | bytes 1024337 | title None | next_data True | flight False
+WARN match page failed /matches/lillestrom-vs-lyon/2qvl0s#6112261
+WARN page has no readable data https://www.fotmob.com/match/6112367 | bytes 1134800 | title None | next_data True | flight False
+WARN match page failed /matches/nec-nijmegen-vs-rennes/2rv7y5#6112367
+WARN page has no readable data https://www.fotmob.com/match/6112371 | bytes 1123707 | title None | next_data True | flight False
+WARN match page failed /matches/ofi-crete-vs-anderlecht/27yimd#6112371
+WARN page has no readable data https://www.fotmob.com/match/6112302 | bytes 1183976 | title None | next_data True | flight False
+WARN match page failed /matches/az-alkmaar-vs-sparta-prague/3gtlvx#6112302
+WARN page has no readable data https://www.fotmob.com/match/6112332 | bytes 1092673 | title None | next_data True | flight False
+WARN match page failed /matches/jagiellonia-biaystok-vs-sunderland/wdvzv#6112332
+WARN page has no readable data https://www.fotmob.com/match/6112359 | bytes 1112333 | title None | next_data True | flight False
+WARN match page failed /matches/celtic-vs-torreense/be9x0cq#6112359
+WARN page has no readable data https://www.fotmob.com/match/6112313 | bytes 487781 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112385 | bytes 458000 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112264 | bytes 506599 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112362 | bytes 488537 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112340 | bytes 467831 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112276 | bytes 472872 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112334 | bytes 477688 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112343 | bytes 454103 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112307 | bytes 463592 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112256 | bytes 521210 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112327 | bytes 474037 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112245 | bytes 465825 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112249 | bytes 489296 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112319 | bytes 489436 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112381 | bytes 463107 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112259 | bytes 488191 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112273 | bytes 475631 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/match/6112295 | bytes 512306 | title None | next_data True | flight False
+WARN page has no readable data https://www.fotmob.com/teams/2182/squad/lech-poznan | bytes 1177078 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=2182&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10247/squad/sparta-prague | bytes 1130376 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10247&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/4622/squad/nk-celje | bytes 962846 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=4622&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8464/squad/nec-nijmegen | bytes 1185042 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8464&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/6033/squad/viktoria-plzen | bytes 1100737 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=6033&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8592/squad/marseille | bytes 1106008 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8592&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9748/squad/lyon | bytes 1130653 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9748&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8472/squad/sunderland | bytes 1231990 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8472&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9754/squad/hapoel-beer-sheva | bytes 1084081 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9754&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8476/squad/lillestrm | bytes 1132825 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8476&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9885/squad/juventus | bytes 1211046 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9885&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8222/squad/ferencvaros | bytes 1018603 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8222&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10013/squad/salzburg | bytes 1116579 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10013&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10014/squad/sturm-graz | bytes 1093449 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10014&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8226/squad/hoffenheim | bytes 1166250 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8226&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/1957/squad/jagiellonia-biaystok | bytes 1171395 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=1957&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/7978/squad/union-st-gilloise | bytes 1152097 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=7978&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9772/squad/benfica | bytes 1174390 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9772&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10156/squad/dinamo-zagreb | bytes 1059896 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10156&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9910/squad/celta-vigo | bytes 1160253 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9910&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8632/squad/levski-sofia | bytes 988825 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8632&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8635/squad/anderlecht | bytes 1195884 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8635&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/866109/squad/ararat-armenia | bytes 930432 | title None | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=866109&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8638/squad/olympiacos | bytes 1283493 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8638&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9925/squad/celtic | bytes 1118550 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9925&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/7753/squad/ofi-crete | bytes 1247628 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=7753&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10188/squad/besiktas | bytes 1160558 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10188&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/212820/squad/torreense | bytes 1045128 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=212820&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9826/squad/crystal-palace | bytes 1205392 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9826&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8678/squad/afc-bournemouth | bytes 1182751 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8678&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8044/squad/omonia-nicosia | bytes 1003242 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8044&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8560/squad/real-sociedad | bytes 1147094 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8560&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8178/squad/bayer-leverkusen | bytes 1161337 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8178&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/8564/squad/milan | bytes 1198200 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=8564&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/10229/squad/az-alkmaar | bytes 1169546 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=10229&ccode3=GBR
+WARN page has no readable data https://www.fotmob.com/teams/9851/squad/rennes | bytes 1116119 | title icInjury | next_data True | flight False
+used FotMob API fallback https://www.fotmob.com/api/data/teams?id=9851&ccode3=GBR
+UEL {'new_matches': 0, 'cached': 72, 'run_seconds': 158, 'at': '2026-11-30T19:29Z'}
