@@ -1,3 +1,3 @@
 ===== BUNDESLIGA
 fixtures 306 table 18 scope None
-BUNDESLIGA {'new_matches': 0, 'cached': 99, 'run_seconds': 43, 'at': '2026-12-01T11:03Z'}
+BUNDESLIGA {'new_matches': 0, 'cached': 99, 'run_seconds': 45, 'at': '2026-12-02T02:01Z'}
