@@ -1295,6 +1295,38 @@
 "utc": "2026-12-04T20:00:00Z",
 "who": "Antonio Sivera"
 },
+"5868151|561164|Fouls 1+ %": {
+"fixture": "5868151",
+"games": 12,
+"key": "Fouls 1+ %",
+"l5": 100,
+"league": "La Liga",
+"market": "Fouls 1+",
+"match": "Deportivo Alav\u00e9s v Espanyol",
+"pid": 561164,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 87,
+"utc": "2026-12-04T20:00:00.000Z",
+"who": "Lucas Boy\u00e9"
+},
+"5868151|561164|Shots 1+ %": {
+"fixture": "5868151",
+"games": 12,
+"key": "Shots 1+ %",
+"l5": 100,
+"league": "La Liga",
+"market": "Shots 1+",
+"match": "Deportivo Alav\u00e9s v Espanyol",
+"pid": 561164,
+"result": "",
+"season": 92,
+"tid": null,
+"true": 80,
+"utc": "2026-12-04T20:00:00.000Z",
+"who": "Lucas Boy\u00e9"
+},
 "5868151|845998|Tackles 1+ %": {
 "fixture": "5868151",
 "games": 13,
