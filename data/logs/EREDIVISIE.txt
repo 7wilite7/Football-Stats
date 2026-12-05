@@ -1,3 +1,3 @@
 ===== EREDIVISIE
 fixtures 306 table 18 scope ['Feyenoord', 'AZ Alkmaar', 'PSV Eindhoven', 'Ajax', 'FC Twente']
-EREDIVISIE {'new_matches': 1, 'cached': 127, 'run_seconds': 12, 'at': '2026-12-05T03:51Z'}
+EREDIVISIE {'new_matches': 0, 'cached': 127, 'run_seconds': 11, 'at': '2026-12-05T15:35Z'}
