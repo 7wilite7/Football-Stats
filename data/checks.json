@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-05T15:38Z",
+  "ok": true,
+  "players_listed": 5443,
+  "errors": [],
+  "warnings": []
+ },
+ {
   "at": "2026-12-05T03:54Z",
   "ok": true,
   "players_listed": 5442,
@@ -1011,13 +1018,6 @@
   "at": "2026-11-08T23:08Z",
   "ok": true,
   "players_listed": 3483,
-  "errors": [],
-  "warnings": []
- },
- {
-  "at": "2026-11-08T19:31Z",
-  "ok": true,
-  "players_listed": 3476,
   "errors": [],
   "warnings": []
  }
