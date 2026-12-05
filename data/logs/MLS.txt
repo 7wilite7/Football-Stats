@@ -1,3 +1,3 @@
 ===== MLS
 fixtures 538 table 30 scope None
-MLS {'new_matches': 0, 'cached': 531, 'run_seconds': 48, 'at': '2026-12-05T03:48Z'}
+MLS {'new_matches': 0, 'cached': 531, 'run_seconds': 51, 'at': '2026-12-05T15:33Z'}
