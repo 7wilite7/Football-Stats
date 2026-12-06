@@ -1,3 +1,3 @@
 ===== LALIGA
 fixtures 380 table 20 scope None
-LALIGA {'new_matches': 3, 'cached': 146, 'run_seconds': 49, 'at': '2026-12-06T03:22Z'}
+LALIGA {'new_matches': 1, 'cached': 147, 'run_seconds': 43, 'at': '2026-12-06T15:31Z'}
