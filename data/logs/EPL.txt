@@ -1,3 +1,3 @@
 ===== EPL
 fixtures 380 table 20 scope None
-EPL {'new_matches': 1, 'cached': 131, 'run_seconds': 47, 'at': '2026-12-05T15:28Z'}
+EPL {'new_matches': 6, 'cached': 137, 'run_seconds': 53, 'at': '2026-12-06T03:21Z'}
