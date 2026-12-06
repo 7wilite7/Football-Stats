@@ -2623,6 +2623,22 @@
 "utc": "2026-12-06T20:00:00Z",
 "who": "\u00c1lvaro Vall\u00e9s"
 },
+"5868153|999171|Saves 3+ %": {
+"fixture": "5868153",
+"games": 14,
+"key": "Saves 3+ %",
+"l5": 80,
+"league": "La Liga",
+"market": "Saves 3+",
+"match": "Atl\u00e9tico Madrid v Real Betis",
+"pid": 999171,
+"result": "",
+"season": 86,
+"tid": null,
+"true": 80,
+"utc": "2026-12-06T20:00:00.000Z",
+"who": "\u00c1lvaro Vall\u00e9s"
+},
 "5868155|10267|Cards 1+ %": {
 "fixture": "5868155",
 "games": 14,
