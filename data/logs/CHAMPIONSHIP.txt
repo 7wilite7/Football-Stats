@@ -1,4 +1,3 @@
 ===== CHAMPIONSHIP
 fixtures 552 table 24 scope None
-WARN no player stats yet /matches/bolton-wanderers-vs-blackburn-rovers/2g7z00#5836970
-CHAMPIONSHIP {'new_matches': 3, 'cached': 220, 'run_seconds': 50, 'at': '2026-12-05T15:32Z'}
+CHAMPIONSHIP {'new_matches': 7, 'cached': 227, 'run_seconds': 55, 'at': '2026-12-06T03:26Z'}
