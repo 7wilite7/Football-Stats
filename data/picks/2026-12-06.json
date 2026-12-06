@@ -79,6 +79,22 @@
 "utc": "2026-12-06T19:45:00Z",
 "who": "Giovanni Daffara"
 },
+"5749770|1669433|Tackles 1+ %": {
+"fixture": "5749770",
+"games": 6,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Tackles 1+",
+"match": "Milan v Parma",
+"pid": 1669433,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 80,
+"utc": "2026-12-06T19:45:00.000Z",
+"who": "Sankhoun Diawara"
+},
 "5749770|466439|Saves 2+ %": {
 "fixture": "5749770",
 "games": 13,
@@ -206,6 +222,22 @@
 "true": 88,
 "utc": "2026-12-06T11:30:00Z",
 "who": "Pietro Comuzzo"
+},
+"5749774|705484|Tackles 1+ %": {
+"fixture": "5749774",
+"games": 5,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Tackles 1+",
+"match": "Genoa v Torino",
+"pid": 705484,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 80,
+"utc": "2026-12-06T11:30:00.000Z",
+"who": "Eray C\u00f6mert"
 },
 "5749774|875672|Tackles 1+ %": {
 "fixture": "5749774",
@@ -366,6 +398,22 @@
 "true": 82,
 "utc": "2026-12-06T17:00:00Z",
 "who": "Nicol\u00f2 Zaniolo"
+},
+"5749775|841672|Tackles 1+ %": {
+"fixture": "5749775",
+"games": 6,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Tackles 1+",
+"match": "Juventus v Udinese",
+"pid": 841672,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 80,
+"utc": "2026-12-06T17:00:00.000Z",
+"who": "Nicol\u00e1s Gonz\u00e1lez"
 },
 "5749775|857269|Tackles 1+ %": {
 "fixture": "5749775",
