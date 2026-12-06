@@ -1,3 +1,4 @@
 ===== TURKEY
 fixtures 306 table 18 scope ['Galatasaray', 'Fenerbahçe', 'Beşiktaş', 'Trabzonspor']
-TURKEY {'new_matches': 1, 'cached': 121, 'run_seconds': 11, 'at': '2026-12-06T03:30Z'}
+WARN no player stats yet /matches/eyupspor-vs-genclerbirligi/1adpcp#5904825
+TURKEY {'new_matches': 2, 'cached': 123, 'run_seconds': 15, 'at': '2026-12-06T15:40Z'}
