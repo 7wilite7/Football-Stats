@@ -1,3 +1,3 @@
 ===== LIGUE1
 fixtures 306 table 18 scope None
-LIGUE1 {'new_matches': 3, 'cached': 117, 'run_seconds': 50, 'at': '2026-12-07T03:44Z'}
+LIGUE1 {'new_matches': 0, 'cached': 117, 'run_seconds': 39, 'at': '2026-12-07T19:03Z'}
