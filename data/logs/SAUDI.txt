@@ -1,3 +1,3 @@
 ===== SAUDI
 fixtures 306 table 18 scope ['Al Qadsiah', 'Al Hilal', 'Al Nassr FC', 'Al Ittihad', 'Al Ahli']
-SAUDI {'new_matches': 0, 'cached': 123, 'run_seconds': 16, 'at': '2026-12-07T03:50Z'}
+SAUDI {'new_matches': 1, 'cached': 124, 'run_seconds': 17, 'at': '2026-12-07T19:08Z'}
