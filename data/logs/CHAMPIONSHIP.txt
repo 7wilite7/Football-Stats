@@ -1,3 +1,3 @@
 ===== CHAMPIONSHIP
 fixtures 552 table 24 scope None
-CHAMPIONSHIP {'new_matches': 1, 'cached': 228, 'run_seconds': 54, 'at': '2026-12-06T15:35Z'}
+CHAMPIONSHIP {'new_matches': 0, 'cached': 228, 'run_seconds': 60, 'at': '2026-12-07T03:45Z'}
