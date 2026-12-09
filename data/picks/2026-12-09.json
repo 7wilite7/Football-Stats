@@ -911,6 +911,22 @@
 "utc": "2026-12-09T20:00:00Z",
 "who": "Liverpool (team)"
 },
+"6106247|8650|Match corners 9+ %": {
+"fixture": "6106247",
+"games": 5,
+"key": "Match corners 9+ %",
+"l5": 100,
+"league": "Champions League",
+"market": "Match corners 9+",
+"match": "Liverpool v FC Porto",
+"pid": null,
+"result": "",
+"season": 100,
+"tid": 8650,
+"true": 80,
+"utc": "2026-12-09T20:00:00.000Z",
+"who": "Liverpool (team)"
+},
 "6106247|8650|Over 1.5 %": {
 "fixture": "6106247",
 "games": 5,
@@ -1229,6 +1245,22 @@
 "tid": 8636,
 "true": 92,
 "utc": "2026-12-09T20:00:00Z",
+"who": "Inter (team)"
+},
+"6106270|8636|Cards 2+ %": {
+"fixture": "6106270",
+"games": 5,
+"key": "Cards 2+ %",
+"l5": 100,
+"league": "Champions League",
+"market": "Cards 2+",
+"match": "Borussia Dortmund v Inter",
+"pid": null,
+"result": "",
+"season": 100,
+"tid": 8636,
+"true": 80,
+"utc": "2026-12-09T20:00:00.000Z",
 "who": "Inter (team)"
 },
 "6106270|8636|Corners 4+ %": {
