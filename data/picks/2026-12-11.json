@@ -959,6 +959,22 @@
 "utc": "2026-12-11T19:45:00Z",
 "who": "Thomas J\u00f8rgensen"
 },
+"5803019|1640973|Tackles 1+ %": {
+"fixture": "5803019",
+"games": 8,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Ligue 1",
+"market": "Tackles 1+",
+"match": "Auxerre v Toulouse",
+"pid": 1640973,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 82,
+"utc": "2026-12-11T19:45:00.000Z",
+"who": "Rafik Messali"
+},
 "5803019|1668299|Tackles 1+ %": {
 "fixture": "5803019",
 "games": 10,
