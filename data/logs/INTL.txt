@@ -142,4 +142,4 @@ WARN no team stats 6633846 'NoneType' object is not subscriptable
 WARN skipped 6633846
 WARN no team stats 6540019 'NoneType' object is not subscriptable
 WARN skipped 6540019
-INTL {'new_matches': 0, 'cached': 413, 'run_seconds': 119, 'at': '2026-12-10T22:33Z'}
+INTL {'new_matches': 0, 'cached': 413, 'run_seconds': 144, 'at': '2026-12-11T11:51Z'}
