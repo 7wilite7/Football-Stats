@@ -2991,6 +2991,22 @@
 "utc": "2026-12-12T15:00:00Z",
 "who": "Terry Devlin"
 },
+"5836999|1367703|Tackles 1+ %": {
+"fixture": "5836999",
+"games": 19,
+"key": "Tackles 1+ %",
+"l5": 60,
+"league": "Championship",
+"market": "Tackles 1+",
+"match": "Portsmouth v Birmingham City",
+"pid": 1367703,
+"result": "",
+"season": 74,
+"tid": null,
+"true": 80,
+"utc": "2026-12-12T15:00:00Z",
+"who": "Terry Devlin"
+},
 "5836999|1433032|Tackles 1+ %": {
 "fixture": "5836999",
 "games": 17,
@@ -3598,6 +3614,22 @@
 "true": 88,
 "utc": "2026-12-12T12:30:00Z",
 "who": "West Bromwich Albion (team)"
+},
+"5837004|304455|Tackles 1+ %": {
+"fixture": "5837004",
+"games": 15,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Championship",
+"market": "Tackles 1+",
+"match": "West Ham United v Bristol City",
+"pid": 304455,
+"result": "",
+"season": 87,
+"tid": null,
+"true": 80,
+"utc": "2026-12-12T15:00:00Z",
+"who": "Jo\u00ebl Veltman"
 },
 "5837004|719219|Tackles 1+ %": {
 "fixture": "5837004",
