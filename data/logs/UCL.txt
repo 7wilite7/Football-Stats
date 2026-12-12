@@ -1,3 +1,3 @@
 ===== UCL
 fixtures 144 table 36 scope ['Real Madrid', 'Barcelona', 'Paris Saint-Germain', 'Como', 'Real Betis', 'Borussia Dortmund', 'Liverpool', 'Sporting CP', 'Arsenal', 'Aston Villa', 'Manchester City', 'Galatasaray', 'Inter', 'FC Porto', 'Club Brugge', 'Villarreal', 'Fenerbahçe', 'Bayern München', 'Atlético Madrid', 'Manchester United', 'Shakhtar Donetsk', 'LASK', 'VfB Stuttgart', 'Viking', 'Napoli', 'RB Leipzig', 'Lille', 'Bodø/Glimt', 'Roma', 'Lens', 'PSV Eindhoven', 'Slavia Prague', 'AEK Athens', 'Feyenoord', 'Sabah FK', 'Slovan Bratislava']
-UCL {'new_matches': 0, 'cached': 108, 'run_seconds': 71, 'at': '2026-12-11T23:21Z'}
+UCL {'new_matches': 0, 'cached': 108, 'run_seconds': 57, 'at': '2026-12-12T12:00Z'}
