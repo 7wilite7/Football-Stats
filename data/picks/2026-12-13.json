@@ -3471,6 +3471,22 @@
 "utc": "2026-12-13T15:15:00Z",
 "who": "Athletic Club (team)"
 },
+"5868163|8315|Over 1.5 %": {
+"fixture": "5868163",
+"games": 15,
+"key": "Over 1.5 %",
+"l5": 80,
+"league": "La Liga",
+"market": "Over 1.5",
+"match": "Deportivo A Coru\u00f1a v Athletic Club",
+"pid": null,
+"result": "",
+"season": 80,
+"tid": 8315,
+"true": 80,
+"utc": "2026-12-13T15:15:00Z",
+"who": "Athletic Club (team)"
+},
 "5868163|950545|Shots 1+ %": {
 "fixture": "5868163",
 "games": 12,
@@ -3500,6 +3516,22 @@
 "season": 93,
 "tid": 9783,
 "true": 93,
+"utc": "2026-12-13T15:15:00Z",
+"who": "Deportivo A Coru\u00f1a (team)"
+},
+"5868163|9783|Over 1.5 %": {
+"fixture": "5868163",
+"games": 15,
+"key": "Over 1.5 %",
+"l5": 80,
+"league": "La Liga",
+"market": "Over 1.5",
+"match": "Deportivo A Coru\u00f1a v Athletic Club",
+"pid": null,
+"result": "",
+"season": 80,
+"tid": 9783,
+"true": 80,
 "utc": "2026-12-13T15:15:00Z",
 "who": "Deportivo A Coru\u00f1a (team)"
 },
@@ -3660,6 +3692,22 @@
 "season": 87,
 "tid": 8371,
 "true": 83,
+"utc": "2026-12-13T20:00:00Z",
+"who": "Osasuna (team)"
+},
+"5868168|8371|Over 1.5 %": {
+"fixture": "5868168",
+"games": 15,
+"key": "Over 1.5 %",
+"l5": 80,
+"league": "La Liga",
+"market": "Over 1.5",
+"match": "Real Madrid v Osasuna",
+"pid": null,
+"result": "",
+"season": 80,
+"tid": 8371,
+"true": 80,
 "utc": "2026-12-13T20:00:00Z",
 "who": "Osasuna (team)"
 },
