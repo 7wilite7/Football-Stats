@@ -2655,6 +2655,22 @@
 "utc": "2026-12-13T16:15:00Z",
 "who": "Lamine Camara"
 },
+"5803025|1524548|Tackles 1+ %": {
+"fixture": "5803025",
+"games": 5,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Ligue 1",
+"market": "Tackles 1+",
+"match": "Rennes v Monaco",
+"pid": 1524548,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 80,
+"utc": "2026-12-13T16:15:00Z",
+"who": "Mamadou Coulibaly"
+},
 "5803025|9829|Cards 1+ %": {
 "fixture": "5803025",
 "games": 13,
