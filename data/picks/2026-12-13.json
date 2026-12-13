@@ -2431,6 +2431,22 @@
 "utc": "2026-12-13T14:00:00Z",
 "who": "Daniel Mu\u00f1oz"
 },
+"5795564|940446|Fouls 1+ %": {
+"fixture": "5795564",
+"games": 8,
+"key": "Fouls 1+ %",
+"l5": 100,
+"league": "Premier League",
+"market": "Fouls 1+",
+"match": "Sunderland v Nottingham Forest",
+"pid": 940446,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 83,
+"utc": "2026-12-13T14:00:00.000Z",
+"who": "Brian Brobbey"
+},
 "5803022|1180547|Fouls 1+ %": {
 "fixture": "5803022",
 "games": 6,
