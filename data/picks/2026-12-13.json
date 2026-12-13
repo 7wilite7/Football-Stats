@@ -63,6 +63,38 @@
 "utc": "2026-12-13T14:00:00Z",
 "who": "Federico Dimarco"
 },
+"5749783|621562|SOT 1+ %": {
+"fixture": "5749783",
+"games": 13,
+"key": "SOT 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "SOT 1+",
+"match": "Inter v Torino",
+"pid": 621562,
+"result": "",
+"season": 92,
+"tid": null,
+"true": 80,
+"utc": "2026-12-13T14:00:00.000Z",
+"who": "Marcus Thuram"
+},
+"5749783|621562|Shots 1+ %": {
+"fixture": "5749783",
+"games": 13,
+"key": "Shots 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Shots 1+",
+"match": "Inter v Torino",
+"pid": 621562,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 87,
+"utc": "2026-12-13T14:00:00.000Z",
+"who": "Marcus Thuram"
+},
 "5749783|705484|Tackles 1+ %": {
 "fixture": "5749783",
 "games": 5,
