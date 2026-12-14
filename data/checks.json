@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-14T10:14Z",
+  "ok": true,
+  "players_listed": 5577,
+  "errors": [],
+  "warnings": []
+ },
+ {
   "at": "2026-12-13T21:27Z",
   "ok": true,
   "players_listed": 5573,
@@ -1012,13 +1019,6 @@
    "INTL_players.csv: missing",
    "INTL_teams.csv: missing"
   ],
-  "warnings": []
- },
- {
-  "at": "2026-11-16T23:17Z",
-  "ok": true,
-  "players_listed": 3483,
-  "errors": [],
   "warnings": []
  }
 ]
