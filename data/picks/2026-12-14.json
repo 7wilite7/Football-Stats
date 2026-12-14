@@ -255,6 +255,22 @@
 "utc": "2026-12-14T19:45:00Z",
 "who": "Saba Goglichidze"
 },
+"5749784|1585676|Shots 1+ %": {
+"fixture": "5749784",
+"games": 13,
+"key": "Shots 1+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Shots 1+",
+"match": "Juventus v Monza",
+"pid": 1585676,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 88,
+"utc": "2026-12-14T19:45:00.000Z",
+"who": "Gustavo Varela"
+},
 "5749784|1676901|Tackles 1+ %": {
 "fixture": "5749784",
 "games": 13,
