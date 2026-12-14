@@ -894,5 +894,21 @@
 "true": 83,
 "utc": "2026-12-14T17:00:00Z",
 "who": "Be\u015fikta\u015f (team)"
+},
+"5904830|737857|Shots 1+ %": {
+"fixture": "5904830",
+"games": 12,
+"key": "Shots 1+ %",
+"l5": 100,
+"league": "Turkey (Gala, Fener, Besiktas, Trabzon)",
+"market": "Shots 1+",
+"match": "Gaziantep FK v Be\u015fikta\u015f",
+"pid": 737857,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 86,
+"utc": "2026-12-14T17:00:00.000Z",
+"who": "Du\u0161an Vlahovi\u0107"
 }
 }
