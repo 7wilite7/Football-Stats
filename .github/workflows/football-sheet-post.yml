@@ -22,5 +22,5 @@ jobs:
           if [ -z "$(git status --porcelain -- sheets/football/)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sheets/football/posted.txt sheets/football/message_ids.tsv sheets/football/delete.txt 2>/dev/null; git add -u sheets/football && git commit -qm "football sheet posted $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
+          git add -A sheets/football && git commit -qm "football sheet posted $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 10; done; exit 1
