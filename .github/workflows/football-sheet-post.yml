@@ -1,0 +1,26 @@
+name: football-sheet-post
+on:
+  push:
+    branches: [main]
+    paths: ["sheets/football/*.pdf"]
+  workflow_dispatch:
+    inputs:
+      latest: {description: "Repost the newest sheet", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: football-sheet-post, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post new sheets to Discord (@everyone FOOTBALL STAT SHEETS)
+        env: {DISCORD_WEBHOOK_FOOTBALL_STATSHEETS: "${{ secrets.DISCORD_WEBHOOK_FOOTBALL_STATSHEETS }}"}
+        run: python3 discord/post_sheet.py ${{ inputs.latest && '--latest' || '' }}
+      - name: Commit posted list
+        run: |
+          if [ -z "$(git status --porcelain -- sheets/football/posted.txt)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sheets/football/posted.txt && git commit -qm "football sheet posted $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 10; done; exit 1
