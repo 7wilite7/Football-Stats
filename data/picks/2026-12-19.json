@@ -4063,6 +4063,22 @@
 "utc": "2026-12-19T17:30:00Z",
 "who": "Villarreal (team)"
 },
+"5868177|1323398|Fouls 1+ %": {
+"fixture": "5868177",
+"games": 12,
+"key": "Fouls 1+ %",
+"l5": 100,
+"league": "La Liga",
+"market": "Fouls 1+",
+"match": "Osasuna v Villarreal",
+"pid": 1323398,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 86,
+"utc": "2026-12-19T17:30:00.000Z",
+"who": "Abel Bretones"
+},
 "5868177|251269|Shots 1+ %": {
 "fixture": "5868177",
 "games": 16,
