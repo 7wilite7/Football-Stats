@@ -1071,6 +1071,22 @@
 "utc": "2026-12-19T12:30:00Z",
 "who": "Harvey Barnes"
 },
+"5795567|860975|Tackles 1+ %": {
+"fixture": "5795567",
+"games": 14,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Premier League",
+"market": "Tackles 1+",
+"match": "Brentford v Newcastle United",
+"pid": 860975,
+"result": "",
+"season": 93,
+"tid": null,
+"true": 81,
+"utc": "2026-12-19T12:30:00.000Z",
+"who": "Joseph Willock"
+},
 "5795567|9937|Cards 1+ %": {
 "fixture": "5795567",
 "games": 15,
