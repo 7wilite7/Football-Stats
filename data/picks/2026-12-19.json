@@ -543,6 +543,22 @@
 "utc": "2026-12-19T14:00:00Z",
 "who": "Sassuolo (team)"
 },
+"5749797|869054|Saves 2+ %": {
+"fixture": "5749797",
+"games": 3,
+"key": "Saves 2+ %",
+"l5": 100,
+"league": "Serie A",
+"market": "Saves 2+",
+"match": "Sassuolo v Parma",
+"pid": 869054,
+"result": "",
+"season": 100,
+"tid": null,
+"true": 89,
+"utc": "2026-12-19T14:00:00.000Z",
+"who": "Stefano Turati"
+},
 "5781848|10229|Cards 1+ %": {
 "fixture": "5781848",
 "games": 16,
