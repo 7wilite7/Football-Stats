@@ -5695,6 +5695,22 @@
 "utc": "2026-12-19T17:30:00Z",
 "who": "Antonio Nusa"
 },
+"5881266|1250443|Tackles 1+ %": {
+"fixture": "5881266",
+"games": 7,
+"key": "Tackles 1+ %",
+"l5": 100,
+"league": "Bundesliga",
+"market": "Tackles 1+",
+"match": "RB Leipzig v Borussia Dortmund",
+"pid": 1250443,
+"result": "",
+"season": 86,
+"tid": null,
+"true": 80,
+"utc": "2026-12-19T17:30:00.000Z",
+"who": "Maxime Est\u00e8ve"
+},
 "5881266|1310001|Tackles 1+ %": {
 "fixture": "5881266",
 "games": 12,
