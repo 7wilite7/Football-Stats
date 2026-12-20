@@ -1,3 +1,3 @@
 ===== SERIEA
 fixtures 380 table 20 scope None
-SERIEA {'new_matches': 2, 'cached': 152, 'run_seconds': 42, 'at': '2026-12-19T11:50Z'}
+SERIEA {'new_matches': 3, 'cached': 155, 'run_seconds': 48, 'at': '2026-12-20T01:14Z'}
