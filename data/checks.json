@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-24T13:49Z",
+  "ok": true,
+  "players_listed": 5577,
+  "errors": [],
+  "warnings": []
+ },
+ {
   "at": "2026-12-24T02:59Z",
   "ok": true,
   "players_listed": 5577,
@@ -1009,13 +1016,6 @@
    "SCOTLAND: fetch kept yesterday's table/fixtures (source returned nothing)",
    "TURKEY: fetch kept yesterday's table/fixtures (source returned nothing)"
   ],
-  "warnings": []
- },
- {
-  "at": "2026-11-24T06:21Z",
-  "ok": true,
-  "players_listed": 5292,
-  "errors": [],
   "warnings": []
  }
 ]
