@@ -12,4 +12,4 @@ part Africa Cup of Nations fixtures since 2026-08-01 0
 part Asian Cup fixtures since 2026-08-01 51
 part Gold Cup fixtures since 2026-08-01 0
 part Friendlies fixtures since 2026-08-01 2
-INTL {'new_matches': 0, 'cached': 414, 'run_seconds': 27, 'at': '2026-12-25T13:39Z'}
+INTL {'new_matches': 0, 'cached': 414, 'run_seconds': 27, 'at': '2026-12-26T02:37Z'}
