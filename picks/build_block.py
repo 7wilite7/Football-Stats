@@ -31,7 +31,7 @@ def keep(p):
     m=re.search(r' (\d)\+ shots on target',lab); a=re.search(r'avg ([\d.]+);',p[3])
     if m and a and int(m.group(1))<=3 and float(a.group(1))>=5: return False
     return True
-short=lambda n:n.replace('AFC ','').replace(' United','').replace(' City','').replace('Wolverhampton Wanderers','Wolves').replace('Hamburger SV','Hamburg').replace('Borussia ','').replace('Eintracht ','').replace('Bayer ','').replace('Queens Park Rangers','QPR').replace('Tottenham Hotspur','Spurs').replace('Blackburn Rovers','Blackburn').replace('1. FC ','').replace(' 05','')
+short=lambda n:n.replace('Manchester City','Man City').replace('Manchester United','Man Utd').replace('AFC ','').replace(' United','').replace(' City','').replace('Wolverhampton Wanderers','Wolves').replace('Hamburger SV','Hamburg').replace('Borussia ','').replace('Eintracht ','').replace('Bayer ','').replace('Queens Park Rangers','QPR').replace('Tottenham Hotspur','Spurs').replace('Blackburn Rovers','Blackburn').replace('1. FC ','').replace(' 05','')
 def nm(s):
     for full in sorted(set(sum([[g['home'],g['away']] for g in res],[])),key=len,reverse=True): s=s.replace(full,short(full))
     return s
