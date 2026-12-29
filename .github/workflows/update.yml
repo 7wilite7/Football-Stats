@@ -24,8 +24,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 300
-    env:
-      GOOGLE_SA_JSON: "${{ secrets.GOOGLE_SA_JSON }}"
     steps:
       - name: Skip the schedule that isn't 6am UK today
         if: github.event_name == 'schedule' && github.event.schedule != '30 22 * * *'
@@ -43,30 +41,19 @@ jobs:
         run: |
           [ "$SKIP" = "1" ] && exit 0
           git config user.name "stats-bot"; git config user.email "stats-bot@users.noreply.github.com"
-          # With the service-account key set, the sheets are written directly (push_sheets.py), so the
-          # finished CSVs in out/ are no longer published in this public repo.
-          if [ -n "$GOOGLE_SA_JSON" ]; then PUBLISH=""; git rm -r -q --cached --ignore-unmatch out; else PUBLISH="out"; fi
+          # The finished CSVs in out/ are never published in this public repo.
+          git rm -r -q --cached --ignore-unmatch out
           LIST="${{ github.event.inputs.leagues }}"; [ -z "$LIST" ] && LIST="$ACTIVE"
           for L in $LIST; do
             python scripts/fetch.py $L || { echo "fetch $L failed"; FAILED="$FAILED $L"; }
             python scripts/build.py || { echo "build failed"; FAILED="$FAILED build($L)"; }
-            git add -A data $PUBLISH
+            git add -A data
             git commit -qm "update $L" || true
             for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
           done
           python scripts/check.py $LIST || FAILED="$FAILED checks(see errors above)"
-          if [ -n "$GOOGLE_SA_JSON" ]; then pip install -q gspread && python scripts/push_sheets.py || FAILED="$FAILED sheet-push"; fi
           git add data/checks.json && git commit -qm "checks" && for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done || true
-          if [ -n "$FAILED" ]; then echo "::error::Leagues that failed to update:$FAILED (sheet keeps their previous numbers)"; exit 1; fi
-      - name: Post "sheet updated" in the paid Discord channel (morning run only)
-        if: success() && env.SKIP != '1' && github.event_name == 'schedule' && github.event.schedule != '30 22 * * *'
-        env: {WEBHOOK: "${{ secrets.DISCORD_WEBHOOK_FOOTBALL }}"}
-        run: |
-          if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK_FOOTBALL secret not set"; exit 0; fi
-          d=$(TZ=Europe/London date '+%a %-d %b')
-          msg="⚽ **Football sheet updated – $d.** Today's hit rates are live (link in the pinned message). Statistical info only, not betting advice. 18+."
-          python3 -c 'import json,sys; print(json.dumps({"content": sys.argv[1], "allowed_mentions": {"parse": []}}))' "$msg" > /tmp/msg.json
-          curl -fsS -m 15 --retry 3 -H "Content-Type: application/json" -d @/tmp/msg.json "$WEBHOOK" && echo "Posted to Discord" || echo "Discord post failed"
+          if [ -n "$FAILED" ]; then echo "::error::Leagues that failed to update:$FAILED (their previous numbers are kept)"; exit 1; fi
       - name: Tell healthchecks.io the update finished
         if: success() && env.SKIP != '1' && github.event_name != 'push'
         env: {HC: "${{ secrets.HC_PING_URL }}"}
