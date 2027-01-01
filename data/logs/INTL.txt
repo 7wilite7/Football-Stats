@@ -11,5 +11,5 @@ part EURO qualifiers fixtures since 2026-08-01 192
 part Africa Cup of Nations fixtures since 2026-08-01 0
 part Asian Cup fixtures since 2026-08-01 51
 part Gold Cup fixtures since 2026-08-01 0
-part Friendlies fixtures since 2026-08-01 2
-INTL {'new_matches': 0, 'cached': 414, 'run_seconds': 20, 'at': '2027-01-01T03:06Z'}
+part Friendlies fixtures since 2026-08-01 4
+INTL {'new_matches': 0, 'cached': 414, 'run_seconds': 28, 'at': '2027-01-01T14:56Z'}
