@@ -3583,6 +3583,22 @@
 "utc": "2027-01-02T20:00:00Z",
 "who": "Lorient (team)"
 },
+"5803030|904021|Shots 1+ %": {
+"fixture": "5803030",
+"games": 12,
+"key": "Shots 1+ %",
+"l5": 100,
+"league": "Ligue 1",
+"market": "Shots 1+",
+"match": "Lorient v Auxerre",
+"pid": 904021,
+"result": "",
+"season": 83,
+"tid": null,
+"true": 83,
+"utc": "2027-01-02T20:00:00.000Z",
+"who": "Romain Faivre"
+},
 "5803031|1033099|Fouls 1+ %": {
 "fixture": "5803031",
 "games": 9,
@@ -4110,6 +4126,22 @@
 "true": 83,
 "utc": "2027-01-02T20:00:00Z",
 "who": "Antoine Mille"
+},
+"5803034|770321|Fouled 1+ %": {
+"fixture": "5803034",
+"games": 10,
+"key": "Fouled 1+ %",
+"l5": 60,
+"league": "Ligue 1",
+"market": "Fouled 1+",
+"match": "Troyes v Rennes",
+"pid": 770321,
+"result": "",
+"season": 80,
+"tid": null,
+"true": 81,
+"utc": "2027-01-02T20:00:00.000Z",
+"who": "Mahdi Camara"
 },
 "5803034|9851|Cards 1+ %": {
 "fixture": "5803034",
